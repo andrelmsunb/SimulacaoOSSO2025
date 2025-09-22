@@ -1,0 +1,1 @@
+# SimulacaoOSSO2025
